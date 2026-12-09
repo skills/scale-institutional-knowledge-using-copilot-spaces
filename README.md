@@ -55,7 +55,26 @@ When copying the exercise, we recommend the following settings:
 
 - For owner, choose your personal account or an organization to host the repository.
 
-- We recommend creating a public repository, since private repositories will use Actions minutes.
+- We recommend creating a public repository, since private repositories will use Actions minutes.OctoAcme Project Management Docs
+Project management processes summary
+OctoAcme manages projects through a collaborative lifecycle: initiate work by clarifying the need, outcomes, and stakeholders; plan scope, milestones, backlog, and dependencies; execute and track delivery with clear ownership, quality practices, and regular communication; manage risks and escalate blockers; prepare and deploy releases safely; and reflect on outcomes through retrospectives that drive continuous improvement. Defined roles and shared process guidance support each phase.
+
+Documentation index
+Project Management Overview — Principles, roles, artifacts, and lifecycle overview.
+Project Initiation — Starting and aligning a project.
+Project Planning — Planning scope, work, milestones, and dependencies.
+Execution and Tracking — Managing delivery and monitoring progress.
+Risks and Communication — Managing risks and stakeholder communication.
+Release and Deployment — Preparing and delivering releases.
+Retrospective and Continuous Improvement — Capturing lessons and improving practices.
+Roles and Personas — Responsibilities and collaboration across project roles.
+Acceptance Criteria
+
+Content aligns with existing process docs
+
+Update improves clarity or closes a documented gap
+
+Proposed content has been reviewed with stakeholders (if needed)
 
 If the exercise isn't ready in 20 seconds, please check the [Actions](../../actions) tab.
 
